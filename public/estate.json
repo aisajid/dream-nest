@@ -1,0 +1,111 @@
+
+[
+  {
+    "id": 1,
+    "estate_title": "The Grand Horizon Villa",
+    "segment_name": "Villa",
+    "description": "Experience luxury living in this stunning villa featuring elegant interiors, a private swimming pool, and beautifully landscaped gardens.",
+    "price": 1250000,
+    "status": "sale",
+    "area": "4500 sq ft",
+    "location": "Beverly Hills, California",
+    "image": "https://i.ibb.co.com/R42CNZNX/estate1.jpg",
+    "facilities": ["Living Room", "Swimming Pool", "Kitchen", "Garden", "Garage"]
+  },
+  {
+    "id": 2,
+    "estate_title": "Skyline Luxury Penthouse",
+    "segment_name": "Penthouse",
+    "description": "Enjoy breathtaking city views from this sophisticated penthouse with modern interiors and premium lifestyle amenities.",
+    "price": 8500,
+    "status": "rent",
+    "area": "2800 sq ft",
+    "location": "Manhattan, New York",
+    "image": "https://i.ibb.co.com/6cbYpJdb/estate2.jpg",
+    "facilities": ["Living Room", "Modern Kitchen", "Gym", "Balcony", "Elevator"]
+  },
+  {
+    "id": 3,
+    "estate_title": "Ocean Pearl Residence",
+    "segment_name": "Beach House",
+    "description": "A beautiful beachfront residence offering panoramic ocean views, luxurious interiors, and an exclusive coastal lifestyle.",
+    "price": 2400000,
+    "status": "sale",
+    "area": "5200 sq ft",
+    "location": "Miami, Florida",
+    "image": "https://i.ibb.co.com/cSz227Fq/estate3.jpg",
+    "facilities": ["Living Room", "Swimming Pool", "Kitchen", "Ocean View", "Terrace"]
+  },
+  {
+    "id": 4,
+    "estate_title": "Green Valley Estate",
+    "segment_name": "Luxury House",
+    "description": "Discover peaceful luxury in a contemporary home surrounded by nature, featuring spacious interiors and elegant architecture.",
+    "price": 1850000,
+    "status": "sale",
+    "area": "3900 sq ft",
+    "location": "Austin, Texas",
+    "image": "https://i.ibb.co.com/R4b4gtHd/estate4.jpg",
+    "facilities": ["Living Room", "Kitchen", "Garden", "Garage", "Fireplace"]
+  },
+  {
+    "id": 5,
+    "estate_title": "Royal Crest Apartments",
+    "segment_name": "Apartment",
+    "description": "Live in style in this premium apartment with contemporary design, modern facilities, and stunning city surroundings.",
+    "price": 4200,
+    "status": "rent",
+    "area": "2100 sq ft",
+    "location": "Dubai Marina, UAE",
+    "image": "https://i.ibb.co.com/8LK6S2ST/estate5.jpg",
+    "facilities": ["Living Room", "Swimming Pool", "Gym", "Kitchen", "Parking"]
+  },
+  {
+    "id": 6,
+    "estate_title": "The Mediterranean Palace",
+    "segment_name": "Villa",
+    "description": "An exquisite Mediterranean villa featuring timeless architecture, a private courtyard, and luxurious outdoor living spaces.",
+    "price": 3100000,
+    "status": "sale",
+    "area": "6000 sq ft",
+    "location": "Marbella, Spain",
+    "image": "https://i.ibb.co.com/MxZYM0wy/estate6.jpg",
+    "facilities": ["Living Room", "Swimming Pool", "Garden", "Kitchen", "Private Courtyard"]
+  },
+  {
+    "id": 7,
+    "estate_title": "Crystal Heights Residence",
+    "segment_name": "Condominium",
+    "description": "Experience sophisticated urban living in this elegant residence with stylish interiors and exceptional amenities.",
+    "price": 6000,
+    "status": "rent",
+    "area": "2400 sq ft",
+    "location": "Toronto, Canada",
+    "image": "https://i.ibb.co.com/wrbBm9Lf/estate7.jpg",
+    "facilities": ["Living Room", "Gym", "Swimming Pool", "Kitchen", "Balcony"]
+  },
+  {
+    "id": 8,
+    "estate_title": "Alpine Serenity Retreat",
+    "segment_name": "Mountain Villa",
+    "description": "Escape to a peaceful mountain retreat featuring breathtaking natural views, warm interiors, and contemporary architecture.",
+    "price": 1700000,
+    "status": "sale",
+    "area": "3600 sq ft",
+    "location": "Aspen, Colorado",
+    "image": "https://i.ibb.co.com/d48x8mQh/estate8.jpg",
+    "facilities": ["Living Room", "Fireplace", "Kitchen", "Garden", "Mountain View"]
+  },
+  {
+    "id": 9,
+    "estate_title": "Grand Oak Duplex",
+    "segment_name": "Duplex",
+    "description": "A beautifully designed modern duplex combining spacious living areas, premium finishes, and comfortable family living.",
+    "price": 980000,
+    "status": "sale",
+    "area": "3200 sq ft",
+    "location": "London, UK",
+    "image": "https://i.ibb.co.com/YBpr4XLb/estate9.jpg",
+    "facilities": ["Living Room", "Kitchen", "Garage", "Garden", "Balcony"]
+  }
+]

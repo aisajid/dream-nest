@@ -2,8 +2,8 @@ import BrandLog from '../../assets/logo.png'
 
 const Footer = () => {
     return (
-        <div className="max-w-7xl mx-auto w-full">
-            <footer className="footer sm:footer-horizontal bg-base-300 p-10 font-medium text-base text-gray-700">
+        <div className="max-w-7xl mx-auto w-full mb-0">
+            <footer className="footer sm:footer-horizontal bg-base-300 p-10 font-medium text-base text-textBrand">
                 <nav className="mx-auto font-description{">
                     <img src={BrandLog} alt="" className='max-w-32' />
 
@@ -12,19 +12,19 @@ const Footer = () => {
 
                 </nav>
                 <nav className="mx-auto font-description font-header">
-                    <h6 className="footer-title text-xl font-header">For business</h6>
+                    <h6 className="footer-title text-footerH  text-xl font-header">For business</h6>
                     <a className="link link-hover">Sell With Us</a>
                     <a className="link link-hover">Partner</a>
                     <a className="link link-hover">Linking</a>
                 </nav>
                 <nav className="mx-auto font-description">
-                    <h6 className="footer-title text-xl font-header">Luxury Estate</h6>
+                    <h6 className="footer-title text-footerH  text-xl font-header">Luxury Estate</h6>
                     <a className="link link-hover">About us</a>
                     <a className="link link-hover">Contact</a>
                     <a className="link link-hover">Sitemap</a>
                 </nav>
                 <nav className="mx-auto font-description font-header">
-                    <h6 className="footer-title text-xl">Follow us on</h6>
+                    <h6 className="footer-title text-footerH text-xl">Follow us on</h6>
                     <div className="grid grid-flow-col gap-4">
                         <a>
                             <svg
@@ -66,7 +66,7 @@ const Footer = () => {
                 </nav>
 
             </footer>
-            <footer className="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4 border-y-2 border-gray-300 font-bold footer-title">
+            <footer className="mb-0 footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4 border-y-2 border-gray-300 font-bold footer-title">
                 <aside>
                     <p>Copyright © {new Date().getFullYear()} - All right reserved by Dream Nest</p>
                 </aside>

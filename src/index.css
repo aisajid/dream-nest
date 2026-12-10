@@ -6,9 +6,18 @@
 @theme {
   --color-mint-500: oklch(0.72 0.11 178);
   --color-bgBlack: rgba(0, 0, 0, 0.4);
+  --color-btnLogin: #d66a04;
+  --color-footerH: #506380;
+  --color-textBrand: #062c57;
+  --color-textBrandLight: rgb(6, 44, 87, 0.3);
+  --color-textBrandLight2: rgb(6, 44, 87, 0.8);
+
 }
 
 
+ul .active{
+    background-color: #062c57;
+}
 
 
 
