@@ -5,8 +5,9 @@ const Header = () => {
     const navLinks = <>
                     <li><NavLink to="/">Home</NavLink></li>
                     <li><NavLink to="/updates">Update Profile</NavLink></li>
+                    <li><NavLink to="/sell-with-us">Sell with Us</NavLink></li>
                     <li><NavLink to="/profile">User Profile</NavLink></li>
-                    <li><Link >Contact</Link></li>
+                    <li><Link to='/contact' >Contact</Link></li>
 
     </>
     return (
@@ -32,7 +33,7 @@ const Header = () => {
                 </ul>
             </div>
             <div className="navbar-end">
-                <Link className="btn" to="/login">Login</Link>
+                <Link className="btn bg-btnLogin px-7 text-white" to="/login">Login</Link>
             </div>
         </div>
     );

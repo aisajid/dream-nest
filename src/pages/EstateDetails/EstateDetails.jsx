@@ -1,7 +1,4 @@
 import { useLoaderData, useParams } from "react-router";
-import { FaHome , FaMapMarkerAlt  } from "react-icons/fa";
-import { MdAreaChart } from "react-icons/md";
-import { Lia500Px } from "react-icons/lia";
 
 const EstateDetails = () => {
 
