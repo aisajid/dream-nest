@@ -1,6 +1,7 @@
-import { Outlet } from 'react-router';
+
 import Header from '../pages/shared/Header';
 import Footer from '../pages/shared/Footer';
+import { Outlet } from 'react-router';
 
 const Root = () => {
     return (

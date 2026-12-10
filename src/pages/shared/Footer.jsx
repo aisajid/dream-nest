@@ -1,25 +1,30 @@
-
+import BrandLog from '../../assets/logo.png'
 
 const Footer = () => {
     return (
         <div className="max-w-7xl mx-auto w-full">
-            <footer className="footer sm:footer-horizontal bg-base-300 text-base-content p-10">
-                <nav className="mx-auto">
-                    <h6 className="footer-title">Services</h6>
-                    <a className="link link-hover">Branding</a>
-                    <a className="link link-hover">Design</a>
-                    <a className="link link-hover">Marketing</a>
-                    <a className="link link-hover">Advertisement</a>
+            <footer className="footer sm:footer-horizontal bg-base-300 p-10 font-medium text-base text-gray-700">
+                <nav className="mx-auto font-description{">
+                    <img src={BrandLog} alt="" className='max-w-32' />
+
+                    <a className="link link-hover">Sell your property</a>
+                    <a className="link link-hover">Find real estate agencies</a>
+
                 </nav>
-                <nav className="mx-auto">
-                    <h6 className="footer-title">Company</h6>
+                <nav className="mx-auto font-description font-header">
+                    <h6 className="footer-title text-xl font-header">For business</h6>
+                    <a className="link link-hover">Sell With Us</a>
+                    <a className="link link-hover">Partner</a>
+                    <a className="link link-hover">Linking</a>
+                </nav>
+                <nav className="mx-auto font-description">
+                    <h6 className="footer-title text-xl font-header">Luxury Estate</h6>
                     <a className="link link-hover">About us</a>
                     <a className="link link-hover">Contact</a>
-                    <a className="link link-hover">Jobs</a>
-                    <a className="link link-hover">Press kit</a>
+                    <a className="link link-hover">Sitemap</a>
                 </nav>
-                <nav className="mx-auto">
-                    <h6 className="footer-title">Social</h6>
+                <nav className="mx-auto font-description font-header">
+                    <h6 className="footer-title text-xl">Follow us on</h6>
                     <div className="grid grid-flow-col gap-4">
                         <a>
                             <svg
@@ -59,6 +64,12 @@ const Footer = () => {
                         </a>
                     </div>
                 </nav>
+
+            </footer>
+            <footer className="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4 border-y-2 border-gray-300 font-bold footer-title">
+                <aside>
+                    <p>Copyright © {new Date().getFullYear()} - All right reserved by Dream Nest</p>
+                </aside>
             </footer>
         </div>
     );
