@@ -9,6 +9,8 @@ import "swiper/css/pagination";
 
 const Banner = () => {
 
+
+
     return (
         <div>
             <Swiper

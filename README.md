@@ -22,3 +22,4 @@ Live Website: https://your-project.web.app
 - aos
 - react-hook-form
 - react-helmet-async
+- react-icons

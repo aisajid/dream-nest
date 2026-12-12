@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 import { useLoaderData, useParams } from "react-router";
 
 const EstateDetails = () => {
@@ -6,12 +7,14 @@ const EstateDetails = () => {
     const {id} = useParams();
 
     const estate = estates.find(e => e.id == id);
-    console.log(estate);
-    console.log(estates, id);
+
 
     const {estate_title, area,  segment_name,  description, facilities, image, location, price, status} = estate;
     return (
-        <div className="flex flex-cols md:flex-row items-center max-w-7xl mx-auto gap-6 p-5 text-textBrand">
+        <div className="my-20 flex flex-col md:flex-row items-center max-w-7xl mx-auto gap-6 p-5 text-textBrand ">
+           <Helmet>
+            <title>Dream Nest | Estate Details</title>
+           </Helmet>
            <div className="md:flex-1  rounded-lg">
              <img src={image} alt="estate-img" className="h-full rounded-lg" />
            </div>

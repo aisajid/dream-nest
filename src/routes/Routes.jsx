@@ -2,11 +2,13 @@ import { createBrowserRouter } from "react-router";
 import Root from "../layouts/Root";
 import Home from "../pages/Home/Home";
 import ErrorPage from "../pages/ErrorPage/ErrorPage";
-import UpdateProfile from "../pages/UpdateProfile/UPdateProfile";
-import Profile from "../pages/Profile/Profile";
 import Login from "../pages/Login/Login";
 import EstateDetails from "../pages/EstateDetails/EstateDetails";
 import SellWithUs from "../pages/SellWithUs/SellWithUs";
+import Register from "../pages/Register/Register";
+import PrivateRoutes from "./PrivateRoutes/PrivateRoutes";
+import UpdateProfile from "../pages/UpdateProfile/UpdateProfile";
+
 
 
 
@@ -29,19 +31,20 @@ let router = createBrowserRouter([
         },
         {
           path: "/updates",
-          Component: UpdateProfile,
+          element: <PrivateRoutes><UpdateProfile></UpdateProfile></PrivateRoutes>,
         },
         {
           path: "/sell-with-us",
-          Component: SellWithUs,
+          element: <PrivateRoutes><SellWithUs></SellWithUs></PrivateRoutes>,
         },
-        {
-          path: "/profile",
-          Component: Profile,
-        },
+
         {
           path: "/login",
           Component: Login,
+        },
+        {
+          path: "/register",
+          Component: Register,
         },
     ]
   },
